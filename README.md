@@ -27,8 +27,8 @@ The notebooks run in Google Colab.
 
 There are two notebooks, and each one runs on its own:
 
-- **Notebook 01** cleans the LUSC clinical data and summarises the patient cohort (Table 1).
-- **Notebook 02** runs the *ZMAT3* analysis: expression across cancer types, both statistical comparisons and the figure.
+- **Notebook 1** cleans the LUSC clinical data and summarises the patient cohort (Table 1).
+- **Notebook 2** runs the *ZMAT3* analysis: expression across cancer types, both statistical comparisons and the figure.
 
 ## Answer
 
